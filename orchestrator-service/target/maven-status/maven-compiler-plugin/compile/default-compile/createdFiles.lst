@@ -1,0 +1,5 @@
+com\example\orchestrator\OrchestratorServiceApplication.class
+com\example\orchestrator\controller\OrchestratorController.class
+com\example\orchestrator\client\CrudServiceClient.class
+com\example\orchestrator\dto\ProductDTO.class
+com\example\orchestrator\service\OrchestratorService.class
